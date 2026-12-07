@@ -176,7 +176,7 @@ a {
   text-decoration: underline;
 }
 
-media (min-width: 40em) {
+@media (min-width: 40em) {
   nav ul {
     display: flex;
     flex-wrap: wrap;
