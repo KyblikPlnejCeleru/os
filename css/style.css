@@ -1,3 +1,181 @@
+:root {
+  color-scheme: light;
+  --barva-textu: #111111;
+  --barva-pozadi: #ffffff;
+  --barva-oddelovac: #333333;
+  --barva-odkaz: #01016f;
+  --barva-zamereni: #005fcc;
+  --barva-na-zamereni: #ffffff;
+  --barva-stranky: #f5f7fb;
+  --barva-druhotny-text: #555555;
+  --barva-hranice: #e1e5ec;
+  --barva-tabulka: #f5f7fb;
+  --barva-stin: rgb(17 17 17 / 8%);
+  font-family: Arial, sans-serif;
+  font-size: 100%;
+}
+
+body {
+  max-width: 62.5rem;
+  margin: 1.25rem auto;
+  padding: 1.25rem;
+  color: var(--barva-textu);
+  background: var(--barva-stranky);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.site-header,
+main,
+footer {
+  max-width: 62.5rem;
+  margin-inline: auto;
+}
+
+.site-header {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: var(--barva-pozadi);
+  box-shadow: 0 0.25rem 1.25rem var(--barva-stin);
+}
+
+.site-header h1 {
+  margin: 0 0 0.25rem;
+}
+
+.site-header > p {
+  margin-top: 0;
+  color: var(--barva-druhotny-text);
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+}
+
+nav a {
+  display: block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 0.4rem;
+  text-decoration: none;
+}
+
+main {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.card {
+  padding: 1.25rem;
+  border: 0.0625rem solid var(--barva-hranice);
+  border-radius: 0.75rem;
+  background: var(--barva-pozadi);
+  box-shadow: 0 0.125rem 0.75rem var(--barva-stin);
+}
+
+#projekty {
+  gap: 1.25rem;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 0.75rem 0 0.25rem;
+}
+
+.card p {
+  margin-bottom: 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+}
+
+tbody tr:nth-child(even) {
+  background: var(--barva-tabulka);
+}
+
+address {
+  font-style: normal;
+}
+
+footer {
+  margin-top: 1.25rem;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+nav ul {
+  padding: 0;
+}
+
+nav li {
+  margin-bottom: 0.5rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+th,
+td {
+  padding: 0.5rem;
+  border: 0.0625rem solid var(--barva-oddelovac);
+}
+
+a {
+  color: var(--barva-odkaz);
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+.skip-link {
+  position: static;
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  padding: 0.35rem 0.65rem;
+  border: 0.0625rem solid var(--barva-hranice);
+  border-radius: 0.4rem;
+  background: var(--barva-pozadi);
+  color: var(--barva-odkaz);
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.skip-link:hover {
+  text-decoration: underline;
+}
+
 @media (min-width: 40em) {
   /* TODO */
 }
