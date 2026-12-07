@@ -267,7 +267,14 @@ a {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  a,
+  nav a {
+    transition: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
