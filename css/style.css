@@ -300,3 +300,18 @@ a {
     outline-offset: 0.25rem;
   }
 }
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --barva-textu: #ffffff;
+    --barva-pozadi: #000000;
+    --barva-oddelovac: #ffffff;
+    --barva-odkaz: #ffff00;
+    --barva-zamereni: #ffffff;
+    --barva-na-zamereni: #000000;
+    --barva-stranky: #000000;
+    --barva-druhotny-text: #ffffff;
+    --barva-hranice: #ffffff;
+    --barva-tabulka: #000000;
+    --barva-stin: rgb(0 0 0 / 0%);
+  }
+}
