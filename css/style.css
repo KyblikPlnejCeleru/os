@@ -159,6 +159,11 @@ a {
   transition: color 150ms ease, background-color 150ms ease;
 }
 
+a:focus-visible {
+  outline: 0.1875rem solid var(--barva-zamereni);
+  outline-offset: 0.125rem;
+}
+
 .skip-link {
   position: static;
   display: inline-block;
