@@ -17,10 +17,10 @@ Tato zpráva shrnuje zkontrolovaný stav statické stránky `index.html` (a souv
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Chybějící viditelný focus styl pro odkazy v běžném režimu (focus byl řešen zejména v `forced-colors`) | Kontrola `css/style.css` (vyhledání `:focus`) | Zatím necommitováno (změna v pracovním stromu: přidáno `a:focus-visible` v `css/style.css`) | 2.4.7 |
-| Obrázky projektů měly absolutní cesty `src="/img/..."` a v upravovaném HTML se objevily drobné chyby v zápisu atributů | Kontrola `index.html`, ruční úprava/oprava řádků projektů | Zatím necommitováno (změna v pracovním stromu: `src="img/..."`, opravené `alt`/uvozovky) | 1.1.1 (souvislost s dostupností obsahu) |
+| Chybějící viditelný focus styl pro odkazy v běžném režimu (focus řešen hlavně v `forced-colors`) | Kontrola `css/style.css` (hledání `:focus`) | `ed0b603` („vylepsene a focus“); doplnění `a:focus-visible` v běžném režimu (aktuální úprava v pracovním stromu, docommitovat před odevzdáním) | 2.4.7 |
+| Obrázky projektů měly absolutní cesty `src="/img/..."` a původně nevhodné/poškozené alt/uvozovky | Kontrola `index.html`, ruční úprava | `20b5a9d` („opraveny cesty k obrazkum“), `b9982b2` („lepsi popisky fotek“); aktuální stav v `index.html` (relativní `img/...`, upravené `alt`) ověřen v pracovním stromu | 1.1.1 (souvislost s dostupností obsahu) |
 
-> Pozn.: Před finálním odevzdáním doplňte skutečné hashe commitů (např. `git log --oneline`) do sloupce „Oprava (commit)“.
+> Historie commitů (poslední): `git log --oneline -5` → `186b37b accessibility md`, `20b5a9d opraveny cesty k obrazkum`, `b9982b2 lepsi popisky fotek`, `ed0b603 vylepsene a focus`, `624c1df style: první barva odkazů`.udet
 
 ## Test media rules
 
