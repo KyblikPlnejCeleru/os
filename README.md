@@ -1,4 +1,14 @@
-# Media rules
+# Osobní stránka (Roman Potocek)
+
+Jednoduchá statická osobní stránka (`index.html`) s informacemi o mně, projektech, dovednostech a kontaktu. Styl je v `css/style.css`, přístupnost je dokumentována v `ACCESSIBILITY.md`.
+
+## Nasazená verze
+
+- GitHub Pages (projekt): https://kyblikplnejceleru.github.io/os/
+
+> Pokud odkaz nefunguje hned po prvním nasazení, zkontrolujte v repozitáři **Settings → Pages**, že zdroj je nastavený na **GitHub Actions** a že workflow „Nasazení na GitHub Pages“ proběhl úspěšně.
+
+## Media rules
 
 | Pravidlo | Co se mění | Proč |
 |---|---|---|
