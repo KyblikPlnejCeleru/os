@@ -235,7 +235,18 @@ a {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    color-scheme: dark;
+    --barva-textu: #f5f5f5;
+    --barva-pozadi: #121212;
+    --barva-oddelovac: #b8b8b8;
+    --barva-odkaz: #8ab4f8;
+    --barva-zamereni: #a8c7fa;
+    --barva-na-zamereni: #121212;
+    --barva-stranky: #0b0b0b;
+    --barva-druhotny-text: #c8c8c8;
+    --barva-hranice: #3a3a3a;
+    --barva-tabulka: #1b1b1b;
+    --barva-stin: rgb(0 0 0 / 35%);
   }
 }
 
