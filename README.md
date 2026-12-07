@@ -20,4 +20,4 @@ Jednoduchá statická osobní stránka (`index.html`) s informacemi o mně, proj
 | `@media (prefers-color-scheme: dark) and (prefers-contrast: more)` | Kombinuje tmavé pozadí s bílým textem a zvýrazněnými světlejšími odkazy. | Zajišťuje maximálně výrazný kontrast při současném tmavém režimu a preferenci kontrastu. |
 | `@media (prefers-reduced-motion: reduce)` | Vypne plynulé rolování a přechodové animace odkazů. | Snižuje pohyb pro uživatele citlivé na animace. |
 | `@media (prefers-reduced-transparency: reduce)` | Nastaví kartám plné pozadí a vypne rozostření. | Odstraňuje průhlednost a rozostření, které mohou zhoršit čitelnost. |
-| `@media (forced-colors: active)` | Použije systémové barvy pro okraje karet, odkazů a fokus. | Zachová viditelné rozhraní při vysokém kontrastu nebo vynucených barvách Windows. |
+| `@media (forced-colors: active)` | Použije systémové barvy pro okraje karet, odkazů a fokus. | Zachová viditelné rozhraní při vysokém kontrastu nebo vynucených barvách Windows.  |
