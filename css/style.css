@@ -251,7 +251,19 @@ a {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --barva-textu: #000000;
+    --barva-pozadi: #ffffff;
+    --barva-oddelovac: #000000;
+    --barva-odkaz: #000080;
+    --barva-zamereni: #000000;
+    --barva-na-zamereni: #ffffff;
+    --barva-stranky: #ffffff;
+    --barva-druhotny-text: #000000;
+    --barva-hranice: #000000;
+    --barva-tabulka: #ffffff;
+    --barva-stin: rgb(0 0 0 / 100%);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
