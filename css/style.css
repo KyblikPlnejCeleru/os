@@ -278,7 +278,10 @@ a {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--barva-pozadi);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
